@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "allowJs": true, "checkJs": true, "noEmit": true, "target": "ES2022",
+    "lib": ["ES2022"], "module": "commonjs", "skipLibCheck": true,
+    "paths": { "@opencode/*": ["../opencode-rune-src/plugins/types/*"] }
+  },
+  "include": ["*.js", "../opencode-rune-src/plugins/opencode.d.ts"]
+}

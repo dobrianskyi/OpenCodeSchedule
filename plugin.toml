@@ -1,0 +1,9 @@
+id = "opencode-schedule"
+name = "OpenCodeSchedule"
+version = "0.4.0"
+contract = "1.15"
+app = "app.js"
+description = "Schedule messages for later in Rune"
+
+[[stores]]
+name = "jobs"
